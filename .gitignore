@@ -1,0 +1,7 @@
+# This repo is public. Customer data must never be committed.
+*.csv
+*.tsv
+*.xls
+*.xlsx
+.env*
+.DS_Store

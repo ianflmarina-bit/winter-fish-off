@@ -1,0 +1,42 @@
+# Falcon Lake Winter Fish-Off website
+
+Ian owns this repo and the derby. His sibling (GitHub: elementspod) is a collaborator. Each of them works with their own Claude, on their own computer. Neither is a programmer: use plain words, do the Git work for them, and don't ask them to run commands.
+
+## Making a change
+1. Get the latest `main` first. The other person may have changed something since.
+2. Make the change, check it in a browser at phone and desktop width, and describe it in a sentence.
+3. When the person says yes, get it onto `main`, by merging a pull request if you can't push to `main` directly. GitHub Pages publishes from `main`, usually within a few minutes.
+4. If the other person changed the same thing, say so and ask. Never force-push or overwrite their work.
+5. To undo something, revert the commit.
+
+## How the site is built
+Plain HTML, CSS and JavaScript. No build step, nothing to install.
+- `index.html`: every page of the site, each in its own `data-view` block. `#prizes`, `#plan` and so on pick which one shows.
+- `site.js`: page switching, search boxes, packing list.
+- `style.css`: all styling.
+- `img/`: photos. Sponsor logos are in `img/sponsors/`. Shrink new photos to about 2000 px wide or less.
+- Every link to a file must be relative (`img/x.jpg`, not `/img/x.jpg`), so the site works at both the preview address and a real domain.
+
+## Where things stand (December 26, 2026)
+- This is a **preview** of the new site. The official site is still winterfishoff.ca, on Squarespace. The domain stays there for now.
+- 2027 tickets are sold on Hi.Events: https://app.hi.events/event/13019/falcon-lake-winter-fish-off. The Tickets page links there and repeats its prices, so update both together.
+- Next change: put the Hi.Events ticket widget on the Tickets page, so people buy without leaving the site. Ian copies the code from his Hi.Events event, under Integrations > Widget Embed. Keep a link to the ticket page as a backup.
+- The prize list and top fifty are from 2026. The rules come from the last posted ones, which say 2025 in places.
+
+## Questions for Ian
+Don't fill these in by guessing. Remove each one here once he answers.
+1. When does early bird pricing end?
+2. What are the 2027 prizes, and the hidden weight prize?
+3. Did any rules change for 2027? If the derby is cancelled, when is the backup draw?
+4. Are any shops selling paper tickets this year? The current site says tickets are online only, so the 2026 shop list was left out.
+5. Which sponsors are back for 2027? Do the three sponsor options on the Sponsors page match what he offers?
+6. Is the hotel code FISH (10% off two nights) good for 2027?
+7. Is $140,000+ the right total raised for St.Amant? Are there yearly totals after 2020?
+
+## Only when Ian says so
+- Moving winterfishoff.ca, or any other domain, to this site.
+- Going live. Steps are in `README.md`.
+- Changing prices, prizes, rules or dates.
+
+## Never put in this repo
+It is public, and so is its history. No customer or mailing lists, ticket buyer details, passwords, API keys or private business numbers. Deleting a file later does not remove it from the history.
