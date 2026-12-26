@@ -24,13 +24,12 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 
 ## Questions for Ian
 Don't fill these in by guessing. Remove each one here once he answers.
-1. When does early bird pricing end?
-2. What are the 2027 prizes, and the hidden weight prize?
-3. Did any rules change for 2027? If the derby is cancelled, when is the backup draw?
-4. Are any shops selling paper tickets this year? The current site says tickets are online only, so the 2026 shop list was left out.
-5. Which sponsors are back for 2027? Do the three sponsor options on the Sponsors page match what he offers?
-6. Is the hotel code FISH (10% off two nights) good for 2027?
-7. Is $140,000+ the right total raised for St.Amant? Are there yearly totals after 2020?
+1. What are the 2027 prizes, and the hidden weight prize?
+2. Did any rules change for 2027? If the derby is cancelled, when is the backup draw?
+3. Are any shops selling paper tickets this year? The current site says tickets are online only, so the 2026 shop list was left out.
+4. Which sponsors are back for 2027? Do the three sponsor options on the Sponsors page match what he offers?
+5. Is the hotel code FISH (10% off two nights) good for 2027?
+6. Is $140,000+ the right total raised for St.Amant? Are there yearly totals after 2020?
 
 ## Only when Ian says so
 - Moving winterfishoff.ca, or any other domain, to this site.
