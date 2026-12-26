@@ -19,8 +19,7 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 
 ## Where things stand (December 26, 2026)
 - This is a **preview** of the new site. The official site is still winterfishoff.ca, on Squarespace. The domain stays there for now.
-- 2027 tickets are sold on Hi.Events: https://app.hi.events/event/13019/falcon-lake-winter-fish-off. The Tickets page links there and repeats its prices, so update both together.
-- Next change: put the Hi.Events ticket widget on the Tickets page, so people buy without leaving the site. Ian copies the code from his Hi.Events event, under Integrations > Widget Embed. Keep a link to the ticket page as a backup.
+- 2027 tickets are sold on Hi.Events (event 13019). The Tickets page shows the Hi.Events ticket widget, so tickets, prices and sale dates are changed in Hi.Events, not here. Keep the link to https://app.hi.events/event/13019/falcon-lake-winter-fish-off under the widget as a backup.
 - The prize list and top fifty are from 2026. The rules come from the last posted ones, which say 2025 in places.
 
 ## Questions for Ian
