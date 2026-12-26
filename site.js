@@ -34,5 +34,19 @@ $$('.pack input').forEach(b => {
   b.addEventListener('change', () => { packed[b.id] = b.checked; try { localStorage.setItem('fishoff-pack', JSON.stringify(packed)); } catch {} });
 });
 
+/* ---------- Videos: load the YouTube player only when someone presses play ---------- */
+$$('a.yt').forEach(a => a.addEventListener('click', e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  const f = document.createElement('iframe');
+  f.className = 'yt';
+  f.title = a.getAttribute('aria-label').replace('Play video: ', '');
+  f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  f.src = `https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0`;
+  a.replaceWith(f);
+  f.focus();
+}));
+
 go(true);
 }
