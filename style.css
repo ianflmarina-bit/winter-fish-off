@@ -144,7 +144,7 @@ input[type=checkbox]{width:24px;height:24px;min-height:0;flex:none;margin:0;acce
 .rules{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px;margin-top:28px}.rules h3{margin-bottom:8px;font-size:23px}.rules li{padding:10px 0;border-top:1px solid #b9c4cc}
 #find,#who{max-width:520px;display:block}#hits,#whohits{min-height:1.6em;margin-top:8px;font-weight:650}
 .prizes .rest,#prizes .rest{counter-reset:n 5}#board{counter-reset:n}
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:28px}.tiers>div{background:#fff;border-radius:8px;padding:24px}.tiers h3{font-size:26px}.tiers p{margin:6px 0 14px}.tiers li{padding:8px 0;border-top:1px solid #d9dee2}
+.tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:28px}.tiers>div{background:#fff;border-radius:8px;padding:24px}.tiers h3{font-size:26px}.tiers p{margin:6px 0 14px}.tiers li{padding:8px 0;border-top:1px solid #d9dee2}
 
 .mock{background:#fff;border:2px dashed #b32672;color:#8f1557;border-radius:6px;padding:10px 14px;font-weight:650;margin-bottom:18px}
 #prog{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px;font-weight:700}
@@ -190,6 +190,7 @@ footer p{font-size:15px}
 .bars li{grid-template-columns:9.6em 1fr 4em;gap:8px;font-size:16px}
 .logos{grid-template-columns:1fr 1fr}
 }
+@media(min-width:861px) and (max-width:1100px){.tiers{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:860px){.rules,.duo{grid-template-columns:minmax(0,1fr)}.faqs{columns:1}.duo figure:first-child{grid-column:auto}.how,.tiers{gap:16px}#sum{order:0}}
 @media(max-width:560px){.kinds li{grid-template-columns:minmax(0,1fr) auto;gap:8px 14px}.kinds .qty{grid-column:1/-1;justify-self:end}.passes li{grid-template-columns:54px minmax(0,1fr);padding:16px;gap:12px}.passes span{grid-column:1/-1;border-left:0;border-top:3px dashed #fff;padding:12px 0 0;display:flex;justify-content:space-between;align-items:center}.home img{width:60px}header .btn{padding:10px 16px}}
 .bars.gifts li{grid-template-columns:3.4em 1fr 4.8em}

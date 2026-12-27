@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<title>Falcon Lake Winter Fish-Off</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+/* GitHub Pages shows this file for any address that doesn't exist. It sends links from the old Squarespace site to the matching page here. */
+const pages = {
+  'ticket-locations': 'tickets', 'prizes': 'prizes', 'new-page': 'prizes', 'rules': 'rules',
+  'frequently-asked-questions': 'faq', 'find-us': 'plan', 'local-accomodations': 'plan',
+  'past-winners': 'results', 'news': 'results', 'news-1': 'results', 'sponsors': 'sponsors',
+  'contact': 'contact', 'contact-1': 'contact'
+};
+const base = location.pathname.startsWith('/winter-fish-off/') ? '/winter-fish-off/' : '/';
+const old = location.pathname.slice(base.length).split('/')[0].toLowerCase();
+location.replace(base + (Object.hasOwn(pages, old) ? '#' + pages[old] : ''));
+</script>
+</head>
+<body>
+<p>This page has moved. <a href="https://winterfishoff.ca/">Go to the Winter Fish-Off home page</a>.</p>
+</body>
+</html>

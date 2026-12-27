@@ -12,6 +12,7 @@ Ian owns this repo and the derby. His sibling (GitHub: elementspod) is a collabo
 ## How the site is built
 Plain HTML, CSS and JavaScript. No build step, nothing to install.
 - `index.html`: every page of the site, each in its own `data-view` block. `#prizes`, `#plan` and so on pick which one shows.
+- `404.html`: sends links from the old Squarespace site to the matching page here.
 - `site.js`: page switching, search boxes, packing list.
 - `style.css`: all styling.
 - `img/`: photos. Sponsor logos are in `img/sponsors/`. Shrink new photos to about 2000 px wide or less.
@@ -21,16 +22,17 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 - This is a **preview** of the new site. The official site is still winterfishoff.ca, on Squarespace. The domain stays there for now.
 - 2027 tickets are sold on Hi.Events (event 13019). The Tickets page shows the Hi.Events ticket widget, so tickets, prices and sale dates are changed in Hi.Events, not here. Keep the link to https://app.hi.events/event/13019/falcon-lake-winter-fish-off under the widget as a backup.
 - **Ticket sales are paused** (December 27, 2026, Ian's decision). The Hi.Events event is unpublished, and the Tickets page shows a "Tickets back soon" note with the widget and backup link commented out. Bring them back only when Ian says so; the steps are in a comment in `index.html`.
+- The sponsor levels (Platinum, Gold, Silver, Bronze) come from Ian's 2027 sponsorship invitation. Keep the two the same.
 - The prize list and top fifty are from 2026. The rules come from the last posted ones, which say 2025 in places.
 
 ## Questions for Ian
 Don't fill these in by guessing. Remove each one here once he answers.
-1. What are the 2027 prizes, and the hidden weight prize?
-2. Did any rules change for 2027? If the derby is cancelled, when is the backup draw?
+1. What are the 2027 prizes, and the hidden weight prize? (The grand prize is $20,000 cash again.)
+2. Some rules will change for 2027, but Ian hasn't worked them out yet. What are they? If the derby is cancelled, when is the backup draw?
 3. Are any shops selling paper tickets this year? The current site says tickets are online only, so the 2026 shop list was left out.
-4. Which sponsors are back for 2027? Do the three sponsor options on the Sponsors page match what he offers?
+4. Which sponsors are back for 2027? Ian expects most of them; leave the logos for now.
 5. Is the hotel code FISH (10% off two nights) good for 2027?
-6. Is $140,000+ the right total raised for St.Amant? Are there yearly totals after 2020?
+6. Are there yearly St.Amant totals after 2020? ($140,000+ in all is confirmed.)
 
 ## Only when Ian says so
 - Moving winterfishoff.ca, or any other domain, to this site.
