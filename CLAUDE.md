@@ -16,10 +16,10 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 - `site.js`: page switching, search boxes, packing list.
 - `style.css`: all styling.
 - `img/`: photos. Sponsor logos are in `img/sponsors/`. Shrink new photos to about 2000 px wide or less.
-- Every link to a file must be relative (`img/x.jpg`, not `/img/x.jpg`), so the site works at both the preview address and a real domain.
+- Every link to a file must be relative (`img/x.jpg`, not `/img/x.jpg`), so the site works at both the github.io address and winterfishoff.ca.
 
 ## Where things stand (December 26, 2026)
-- This is a **preview** of the new site. The official site is still winterfishoff.ca, on Squarespace. The domain stays there for now.
+- This is the **live** site at winterfishoff.ca (Ian said go on December 27, 2026). Anything on `main` is public right away. The domain is still registered at Squarespace, and the old site is kept there as a backup. Don't delete the `CNAME` file: it connects the domain.
 - 2027 tickets are sold on Hi.Events (event 13019). The Tickets page shows the Hi.Events ticket widget, so tickets, prices and sale dates are changed in Hi.Events, not here. Keep the link to https://app.hi.events/event/13019/falcon-lake-winter-fish-off under the widget as a backup.
 - **Ticket sales are paused** (December 27, 2026, Ian's decision). The Hi.Events event is unpublished, and the Tickets page shows a "Tickets back soon" note with the widget and backup link commented out. Bring them back only when Ian says so; the steps are in a comment in `index.html`.
 - The sponsor levels (Platinum, Gold, Silver, Bronze) come from Ian's 2027 sponsorship invitation. Keep the two the same.
@@ -35,8 +35,7 @@ Don't fill these in by guessing. Remove each one here once he answers.
 6. Are there yearly St.Amant totals after 2020? ($140,000+ in all is confirmed.)
 
 ## Only when Ian says so
-- Moving winterfishoff.ca, or any other domain, to this site.
-- Going live. Steps are in `README.md`.
+- Moving winterfishoff.ca, or any other domain.
 - Changing prices, prizes, rules or dates.
 
 ## Never put in this repo
