@@ -32,7 +32,7 @@ Don't fill these in by guessing. Remove each one here once he answers.
 3. Are any shops selling paper tickets this year? The current site says tickets are online only, so the 2026 shop list was left out.
 4. Which sponsors are back for 2027? Ian expects most of them; leave the logos for now.
 5. Is the hotel code FISH (10% off two nights) good for 2027?
-6. Are there yearly St.Amant totals after 2020? ($140,000+ in all is confirmed.)
+6. What was the 2024 St.Amant total? It is left off the St.Amant page until Ian confirms it. Is there an exact 2025 total? The page says $18,000+. ($140,000+ in all is confirmed.)
 
 ## Only when Ian says so
 - Moving winterfishoff.ca, or any other domain.
