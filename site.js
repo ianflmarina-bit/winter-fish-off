@@ -36,10 +36,45 @@ if (squares.length) {
 /* ---------- Families page: tug the line, name your hole ---------- */
 const next = (list, i) => list[i % list.length];
 if ($('#tug')) {
-  const haul = [['boot', 'A boot. Left foot, size 11.'], ['perch', 'A perch! Don’t laugh. Little ones can win too.'], ['mitten', 'So that’s where the mitten went.'], ['sandwich', 'Somebody’s sandwich. Put it back.'], ['stick', 'A stick. A real beauty of a stick.'], ['pike', 'A PIKE! Hang on to your kid!']];
-  let pulls = 0;
+  /* thing on the hook, words beside the button, what the kid says, who answers, the answer. | starts a new line. */
+  const haul = [
+    ['boot', 'A boot. Left foot, size 11.', 'I GOT ONE!', 'dad', 'Hey, that’s|my boot.'],
+    ['perch', 'A perch! Don’t laugh. Little ones can win too.', 'IT’S HUGE!', 'mom', 'Yes it is,|sweetie.'],
+    ['mitten', 'So that’s where the mitten went.', 'My mitten!', 'mom', 'That’s the|third one.'],
+    ['sandwich', 'Somebody’s sandwich. Put it back.', 'Lunch!', 'mom', 'Do NOT|eat that.'],
+    ['stick', 'A stick. A real beauty of a stick.', 'Can we|keep it?', 'dad', 'We have|sticks.'],
+    ['pike', 'A PIKE! Hang on to your kid!', 'DAAAAD!', 'dad', 'Don’t|let go!']];
+  /* Speech bubbles in the drawing. x is the middle of the bubble; its tail ends at tail, tip. */
+  const spot = { dad: { x: 482, tail: 490, tip: 244 }, kid: { x: 700, tail: 708, tip: 294 }, mom: { x: 948, tail: 990, tip: 252 } };
+  const say = (who, words) => {
+    const g = $('#says-' + who), { x, tail, tip } = spot[who];
+    g.replaceChildren();
+    if (!words) return;
+    const make = (tag, at, parent) => {
+      const e = document.createElementNS('http://www.w3.org/2000/svg', tag);
+      for (const k in at) e.setAttribute(k, at[k]);
+      parent.append(e);
+      return e;
+    };
+    const inner = make('g', {}, g), shape = make('path', {}, inner), lines = words.split('|'), low = tip - 20;
+    const texts = lines.map((t, i) => {
+      const e = make('text', { x, y: low - 18 - (lines.length - 1 - i) * 32 }, inner);
+      e.textContent = t;
+      return e;
+    });
+    const w = Math.max(...texts.map(t => t.getComputedTextLength())) / 2 + 20, h = lines.length * 32 + 20, r = 18;
+    shape.setAttribute('d', `M${x - w + r} ${low - h}H${x + w - r}q${r} 0 ${r} ${r}V${low - r}q0 ${r} ${-r} ${r}H${tail + 14}L${tail} ${tip}L${tail - 10} ${low}H${x - w + r}q${-r} 0 ${-r} ${-r}V${low - h + r}q0 ${-r} ${r} ${-r}z`);
+  };
+  let pulls = 0, later;
+  const hush = () => { clearTimeout(later); Object.keys(spot).forEach(who => say(who)); };
+  document.fonts.load('32px "Gochi Hand"').catch(() => {}).then(() => {
+    if (pulls) return;
+    say('dad', 'Any minute|now.');
+    later = setTimeout(() => say('mom', 'You said that|an hour ago.'), 1500);
+  });
   $('#tug').addEventListener('click', () => {
-    const [thing, words] = next(haul, pulls++), parts = $$('.tug, .line2');
+    const [thing, words, yell, who, answer] = next(haul, pulls++), parts = $$('.tug, .line2');
+    hush();
     parts.forEach(p => p.classList.remove('up'));
     $('#tug').disabled = true;
     $('#what').textContent = '…';
@@ -49,6 +84,8 @@ if ($('#tug')) {
       $('#what').textContent = words;
       $('#tug').textContent = 'Try again';
       $('#tug').disabled = false;
+      say('kid', yell);
+      later = setTimeout(() => say(who, answer), 1000);
     }, 600);
   });
   $('.under .grab').addEventListener('click', () => $('#tug').click());
