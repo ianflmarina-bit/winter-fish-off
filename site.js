@@ -1,22 +1,12 @@
 {
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 
-/* ---------- Pages: show the data-view that holds the #link's target ---------- */
-const views = $$('[data-view]');
-const go = first => {
-  const el = document.getElementById(location.hash.slice(1)) || $('#home');
-  const view = el.closest('[data-view]') || $('#home');
-  views.forEach(v => { v.hidden = v !== view; });
-  $$('#links a').forEach(a => a.getAttribute('href') === '#' + view.id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-  menu(false);
-  if (el === view) { if (!first || location.hash) scrollTo(0, 0); } else el.scrollIntoView();
-};
+/* ---------- Menu ---------- */
 const menu = open => { $('#links').classList.toggle('open', open); $('#menu').setAttribute('aria-expanded', open); };
 $('#menu').addEventListener('click', () => menu($('#menu').getAttribute('aria-expanded') !== 'true'));
-addEventListener('hashchange', () => go());
 
 /* ---------- Search boxes ---------- */
-const filter = (box, items, note, what) => $(box).addEventListener('input', e => {
+const filter = (box, items, note, what) => $(box)?.addEventListener('input', e => {
   const q = e.target.value.trim().toLowerCase();
   let n = 0;
   $$(items).forEach(i => { i.hidden = !!q && !i.textContent.toLowerCase().includes(q); if (!i.hidden) n++; });
@@ -49,7 +39,7 @@ $$('a.yt').forEach(a => a.addEventListener('click', e => {
 }));
 
 /* ---------- Email sign-up: send to the Google Form without leaving the page ---------- */
-$('#signup').addEventListener('submit', async e => {
+$('#signup')?.addEventListener('submit', async e => {
   e.preventDefault();
   const form = e.target, note = form.querySelector('[role=status]'), button = form.querySelector('button');
   button.disabled = true;
@@ -64,6 +54,4 @@ $('#signup').addEventListener('submit', async e => {
   }
   button.disabled = false;
 });
-
-go(true);
 }
