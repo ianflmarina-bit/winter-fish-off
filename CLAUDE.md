@@ -5,7 +5,7 @@ Ian owns this repo and the derby. His sibling (GitHub: elementspod) is a collabo
 ## Making a change
 1. Get the latest `main` first. The other person may have changed something since.
 2. Make the change, check it in a browser at phone and desktop width, and describe it in a sentence.
-3. When the person says yes, get it onto `main`, by merging a pull request if you can't push to `main` directly. GitHub Pages publishes from `main`, usually within a few minutes.
+3. When the person says yes, get it onto `main`, by merging a pull request if you can't push to `main` directly. The "Publish website" action (`.github/workflows/publish.yml`) puts `main` live on GitHub Pages, usually within a few minutes.
 4. If the other person changed the same thing, say so and ask. Never force-push or overwrite their work.
 5. To undo something, revert the commit.
 

@@ -1,0 +1,38 @@
+# Puts the website live whenever main changes. No build step: the files are published as they are.
+# On a pull request it only packs the files, to check that GitHub can run it.
+name: Publish website
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Leave out files that aren't part of the site
+        run: rm -rf .github CLAUDE.md README.md .gitignore
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+  live:
+    if: github.ref == 'refs/heads/main'
+    needs: pack
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.go.outputs.page_url }}
+    steps:
+      - id: go
+        uses: actions/deploy-pages@v5
