@@ -208,9 +208,7 @@ footer p{font-size:15px}
 /* ---------- Families page ---------- */
 .under{display:block;width:100%;height:clamp(400px,50vw,840px);margin-top:clamp(-50px,-4vw,-10px);position:relative;z-index:-1}
 .facts.deep{background:#082c42}
-.kidwin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(28px,5vw,72px);align-items:center}
-.kidwin .lbs{font-size:clamp(66px,11.5vw,150px);font-weight:850;font-stretch:100%;letter-spacing:-.05em;line-height:.9;white-space:nowrap}
-.kidwin>div{display:grid;gap:14px;font-size:19px}
+.kidwin>div{display:grid;gap:14px;font-size:19px;max-width:920px}.kidwin>div p{max-width:36em}
 .bingo{background:var(--amant);color:#fff}
 .card{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .card li{border:0;display:grid}
@@ -230,7 +228,6 @@ footer p{font-size:15px}
 .under .line2{transition:opacity .2s}.under .line2.up{opacity:0}
 .reel{background:#082c42;color:#fff;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;justify-content:center;padding:4px var(--pad) 22px}
 .reel p{font-size:28px;text-align:center;min-height:1.15em}
-.kidwin .lbs .hand{font-size:clamp(26px,3vw,38px);letter-spacing:0;white-space:normal;transform:rotate(-3deg);margin-top:18px}
 .ic{display:block;height:84px;margin-bottom:12px}
 .kidday .steps{margin-bottom:28px}.after{max-width:44em}
 .namer{background:var(--sky);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px clamp(28px,5vw,72px);align-items:center}
@@ -243,5 +240,14 @@ footer p{font-size:15px}
 .snap{background:#fff;padding:12px 12px 4px;border:1px solid #cfd8de;transform:rotate(1.6deg);box-shadow:0 8px 22px #14171a26}.snap figcaption{font-size:26px;text-align:center}
 @media(prefers-reduced-motion:reduce){.under .big,.under .bob,.talk>g{animation:none}.under .tug{transition:none}}
 .last{display:grid;gap:22px}.last>div{max-width:44em}.last h2{margin-bottom:12px}
-@media(max-width:860px){.namer{grid-template-columns:minmax(0,1fr)}.kidwin{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.namer{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.under{height:380px;margin-top:-10px}.card{gap:5px}.card label{min-height:92px;padding:5px;font-size:13px;border-radius:6px}}
+.clips{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.clips li:first-child{transform:rotate(-1.1deg)}.clips li:last-child{transform:rotate(.9deg)}
+.clips a{display:grid;gap:14px;align-content:start;height:100%;background:#fff;padding:clamp(20px,2.6vw,32px);text-decoration:none;box-shadow:0 8px 20px #14171a40}
+.clips .paper{font-size:15px;border-top:3px double #14171a;padding-top:12px}
+.clips .head2{font:700 22px/1.2 Georgia,"Times New Roman",serif}
+.clips .todo{display:grid;place-items:center;text-align:center;min-height:150px}
+.clips .prize{font-size:clamp(44px,6vw,78px);font-weight:850;font-stretch:105%;letter-spacing:-.03em;line-height:1}.clips .won{font-size:18px;font-weight:650}
+.clips .hand{font-size:28px}.clips u{font-weight:700;text-underline-offset:3px}
+@media(max-width:700px){.clips{grid-template-columns:minmax(0,1fr)}}
