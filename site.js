@@ -51,6 +51,7 @@ if ($('#tug')) {
       $('#tug').disabled = false;
     }, 600);
   });
+  $('.under .grab').addEventListener('click', () => $('#tug').click());
   const names = ['Holey Moley', 'Gary', 'The Money Pit', 'Perch Palace', 'Grandpa’s Office', 'Sir Drips-a-Lot', 'Hole Lotta Nothing', 'The Fish Are Over There', 'Cold Bum Café', 'Still Gary', 'Walleye World', 'No Vacancy', 'The Good Hole', 'Gary 2'];
   let named = 0;
   $('#rename').addEventListener('click', () => { $('#holename').textContent = next(names, ++named); });
