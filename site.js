@@ -24,6 +24,14 @@ $$('.pack input').forEach(b => {
   b.addEventListener('change', () => { packed[b.id] = b.checked; try { localStorage.setItem('fishoff-pack', JSON.stringify(packed)); } catch {} });
 });
 
+/* ---------- Fish tales page: x-ray the line-up ---------- */
+$('#scan')?.addEventListener('click', e => {
+  const on = $('#lineup').classList.toggle('on');
+  e.target.setAttribute('aria-pressed', on);
+  e.target.textContent = on ? 'Put them back' : 'X-ray the suspects';
+  $('#scanned').textContent = on ? 'No. 1, you can go. The rest of you, stay put.' : 'One of these fish is innocent.';
+});
+
 /* ---------- Videos: load the YouTube player only when someone presses play ---------- */
 $$('a.yt').forEach(a => a.addEventListener('click', e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
