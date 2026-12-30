@@ -37,4 +37,21 @@ $$('a.yt').forEach(a => a.addEventListener('click', e => {
   a.replaceWith(f);
   f.focus();
 }));
+
+/* ---------- Email sign-up: send to the Google Form without leaving the page ---------- */
+$('#signup')?.addEventListener('submit', async e => {
+  e.preventDefault();
+  const form = e.target, note = form.querySelector('[role=status]'), button = form.querySelector('button');
+  button.disabled = true;
+  note.textContent = 'Sending…';
+  try {
+    /* Google doesn't let other sites read its answer, so this only catches a lost connection. */
+    await fetch(form.action, { method: 'POST', mode: 'no-cors', body: new URLSearchParams(new FormData(form)) });
+    form.reset();
+    note.textContent = 'Thanks, you’re on the list!';
+  } catch {
+    note.textContent = 'That didn’t go through. Please try again, or email ian.flmarina@gmail.com and ask to be added.';
+  }
+  button.disabled = false;
+});
 }
