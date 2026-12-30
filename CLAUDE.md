@@ -23,7 +23,7 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 - 2027 tickets are sold on Hi.Events (event 13019). The Tickets page shows the Hi.Events ticket widget, so tickets, prices and sale dates are changed in Hi.Events, not here. Keep the link to https://app.hi.events/event/13019/falcon-lake-winter-fish-off under the widget as a backup.
 - **Ticket sales are paused** (December 27, 2026, Ian's decision). The Hi.Events event is unpublished, and the Tickets page shows a "Tickets back soon" note with the widget and backup link commented out. Bring them back only when Ian says so; the steps are in a comment in `index.html`.
 - The sponsor levels (Platinum, Gold, Silver, Bronze) come from Ian's 2027 sponsorship invitation. Keep the two the same.
-- The prize list and top fifty are from 2026. The rules come from the last posted ones, which say 2025 in places.
+- The prize list and top fifty are from 2026. The top 5 prizes appear twice in `index.html`, on the home page and the Prizes page: change both together, along with the "These are the 2026 prizes" notes. The rules come from the last posted ones, which say 2025 in places.
 
 ## Questions for Ian
 Don't fill these in by guessing. Remove each one here once he answers.
