@@ -24,6 +24,15 @@ $$('.pack input').forEach(b => {
   b.addEventListener('change', () => { packed[b.id] = b.checked; try { localStorage.setItem('fishoff-pack', JSON.stringify(packed)); } catch {} });
 });
 
+/* ---------- Ice bingo on the Families page: ticks are saved by the packing list code above ---------- */
+const squares = $$('.card input');
+if (squares.length) {
+  const four = [0, 1, 2, 3], lines = [...four.map(r => four.map(c => r * 4 + c)), ...four.map(c => four.map(r => r * 4 + c)), [0, 5, 10, 15], [3, 6, 9, 12]];
+  const call = () => { $('.call').textContent = squares.every(b => b.checked) ? 'Full card! You saw the whole derby.' : lines.some(l => l.every(i => squares[i].checked)) ? 'Bingo! Now yell it.' : ''; };
+  squares.forEach(b => b.addEventListener('change', call));
+  call();
+}
+
 /* ---------- Videos: load the YouTube player only when someone presses play ---------- */
 $$('a.yt').forEach(a => a.addEventListener('click', e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
