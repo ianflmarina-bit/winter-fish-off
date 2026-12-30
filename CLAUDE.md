@@ -11,9 +11,14 @@ Ian owns this repo and the derby. His sibling (GitHub: elementspod) is a collabo
 
 ## How the site is built
 Plain HTML, CSS and JavaScript. No build step, nothing to install.
-- `index.html`: every page of the site, each in its own `data-view` block. `#prizes`, `#plan` and so on pick which one shows.
-- `404.html`: sends links from the old Squarespace site to the matching page here.
-- `site.js`: page switching, search boxes, packing list.
+- Each page is its own file: `index.html` (home), `tickets.html`, `prizes.html`, `plan.html`, `rules.html`, `results.html`, `stamant.html`, `sponsors.html`. Google lists them separately, so each has its own title, description and `canonical` address.
+- The header, menu and footer are copied into all eight files. Change them in all eight.
+- Link between pages without `.html` (`prizes`, or `./` for home). GitHub Pages finds the file. To try the site on a computer, run `npx http-server`, which does the same.
+- `news/`, `find-us.html`, `past-winners.html` and the other tiny files forward old Squarespace addresses that Google and other sites still link to. Keep them.
+- `404.html`: sends any other unknown address to the nearest page.
+- `sitemap.xml` and `robots.txt`: tell Google which pages exist. Add new pages to the sitemap.
+- The event details for Google are in a script near the top of `index.html`. If the date, times or place change, change them there too.
+- `site.js`: phone menu, search boxes, packing list, videos.
 - `style.css`: all styling.
 - `img/`: photos. Sponsor logos are in `img/sponsors/`. Shrink new photos to about 2000 px wide or less.
 - Every link to a file must be relative (`img/x.jpg`, not `/img/x.jpg`), so the site works at both the github.io address and winterfishoff.ca.
@@ -21,9 +26,9 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 ## Where things stand (December 26, 2026)
 - This is the **live** site at winterfishoff.ca (Ian said go on December 27, 2026). Anything on `main` is public right away. The domain is still registered at Squarespace, and the old site is kept there as a backup. Don't delete the `CNAME` file: it connects the domain.
 - 2027 tickets are sold on Hi.Events (event 13019). The Tickets page shows the Hi.Events ticket widget, so tickets, prices and sale dates are changed in Hi.Events, not here. Keep the link to https://app.hi.events/event/13019/falcon-lake-winter-fish-off under the widget as a backup.
-- **Ticket sales are paused** (December 27, 2026, Ian's decision). The Hi.Events event is unpublished, and the Tickets page shows a "Tickets back soon" note with the widget and backup link commented out. Bring them back only when Ian says so; the steps are in a comment in `index.html`.
+- **Ticket sales are paused** (December 27, 2026, Ian's decision). The Hi.Events event is unpublished, and the Tickets page shows a "Tickets back soon" note with the widget and backup link commented out. Bring them back only when Ian says so; the steps are in a comment in `tickets.html`.
 - The sponsor levels (Platinum, Gold, Silver, Bronze) come from Ian's 2027 sponsorship invitation. Keep the two the same.
-- The prize list and top fifty are from 2026. The top 5 prizes appear twice in `index.html`, on the home page and the Prizes page: change both together, along with the "These are the 2026 prizes" notes. The rules come from the last posted ones, which say 2025 in places.
+- The prize list and top fifty are from 2026. The top 5 prizes appear in both `index.html` and `prizes.html`: change both together, along with the "These are the 2026 prizes" notes. The rules come from the last posted ones, which say 2025 in places.
 
 ## Questions for Ian
 Don't fill these in by guessing. Remove each one here once he answers.
