@@ -28,9 +28,32 @@ $$('.pack input').forEach(b => {
 const squares = $$('.card input');
 if (squares.length) {
   const four = [0, 1, 2, 3], lines = [...four.map(r => four.map(c => r * 4 + c)), ...four.map(c => four.map(r => r * 4 + c)), [0, 5, 10, 15], [3, 6, 9, 12]];
-  const call = () => { $('.call').textContent = squares.every(b => b.checked) ? 'Full card! You saw the whole derby.' : lines.some(l => l.every(i => squares[i].checked)) ? 'Bingo! Now yell it.' : ''; };
+  const call = () => { $('.call').textContent = squares.every(b => b.checked) ? 'Full card! You win. We don’t know what, but you win.' : lines.some(l => l.every(i => squares[i].checked)) ? 'BINGO! (You have to yell it.)' : ''; };
   squares.forEach(b => b.addEventListener('change', call));
   call();
+}
+
+/* ---------- Families page: tug the line, name your hole ---------- */
+const next = (list, i) => list[i % list.length];
+if ($('#tug')) {
+  const haul = [['boot', 'A boot. Left foot, size 11.'], ['perch', 'A perch! Don’t laugh. Little ones can win too.'], ['mitten', 'So that’s where the mitten went.'], ['sandwich', 'Somebody’s sandwich. Put it back.'], ['stick', 'A stick. A real beauty of a stick.'], ['pike', 'A PIKE! Hang on to your kid!']];
+  let pulls = 0;
+  $('#tug').addEventListener('click', () => {
+    const [thing, words] = next(haul, pulls++), parts = $$('.tug, .line2');
+    parts.forEach(p => p.classList.remove('up'));
+    $('#tug').disabled = true;
+    $('#what').textContent = '…';
+    setTimeout(() => {
+      $('#caught').setAttribute('href', '#c-' + thing);
+      parts.forEach(p => p.classList.add('up'));
+      $('#what').textContent = words;
+      $('#tug').textContent = 'Try again';
+      $('#tug').disabled = false;
+    }, 600);
+  });
+  const names = ['Holey Moley', 'Gary', 'The Money Pit', 'Perch Palace', 'Grandpa’s Office', 'Sir Drips-a-Lot', 'Hole Lotta Nothing', 'The Fish Are Over There', 'Cold Bum Café', 'Still Gary', 'Walleye World', 'No Vacancy', 'The Good Hole', 'Gary 2'];
+  let named = 0;
+  $('#rename').addEventListener('click', () => { $('#holename').textContent = next(names, ++named); });
 }
 
 /* ---------- Videos: load the YouTube player only when someone presses play ---------- */
