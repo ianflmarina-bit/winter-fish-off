@@ -48,5 +48,25 @@ $$('a.yt').forEach(a => a.addEventListener('click', e => {
   f.focus();
 }));
 
+/* ---------- Email sign-up: send to Kit without leaving the page ---------- */
+$('#signup').addEventListener('submit', async e => {
+  e.preventDefault();
+  const form = e.target, note = form.querySelector('[role=status]'), button = form.querySelector('button');
+  button.disabled = true;
+  note.textContent = 'Sending…';
+  try {
+    const r = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+    const answer = await r.json();
+    /* Kit sometimes wants to check that a person is signing up, on its own page. */
+    if (answer.status === 'quarantined' && /^https:\/\/([\w-]+\.)*kit\.com\//.test(answer.url)) { location.href = answer.url; return; }
+    if (!r.ok || answer.status !== 'success') throw new Error('not signed up');
+    form.reset();
+    note.textContent = 'Almost done. Check your email and click the link to confirm.';
+  } catch {
+    note.textContent = 'That didn’t go through. Please try again, or email ian.flmarina@gmail.com and ask to be added.';
+  }
+  button.disabled = false;
+});
+
 go(true);
 }
