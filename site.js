@@ -38,6 +38,16 @@ $$('a.yt').forEach(a => a.addEventListener('click', e => {
   f.focus();
 }));
 
+/* ---------- Tickets: Eventbrite's checkout, inside the Tickets page ---------- */
+if ($('#eventbrite')) {
+  if (window.EBWidgets) {
+    window.EBWidgets.createWidget({ widgetType: 'checkout', eventId: '2004909535391', iframeContainerId: 'eventbrite', iframeContainerHeight: 700 });
+  } else {
+    /* An ad blocker or a bad connection can stop Eventbrite from loading. */
+    $('#eventbrite').innerHTML = '<p>The ticket box didn’t load. <a href="https://www.eventbrite.ca/e/2004909535391">Buy on our Eventbrite page</a> instead.</p>';
+  }
+}
+
 /* ---------- Email sign-up: send to the Google Form without leaving the page ---------- */
 $('#signup')?.addEventListener('submit', async e => {
   e.preventDefault();

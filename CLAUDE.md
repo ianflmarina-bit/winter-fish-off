@@ -25,8 +25,9 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 
 ## Where things stand (December 26, 2026)
 - This is the **live** site at winterfishoff.ca (Ian said go on December 27, 2026). Anything on `main` is public right away. The domain is still registered at Squarespace, and the old site is kept there as a backup. Don't delete the `CNAME` file: it connects the domain.
-- 2027 tickets are sold on Hi.Events (event 13019). The Tickets page shows the Hi.Events ticket widget, so tickets, prices and sale dates are changed in Hi.Events, not here. Keep the link to https://app.hi.events/event/13019/falcon-lake-winter-fish-off under the widget as a backup.
-- **Ticket sales are paused** (December 27, 2026, Ian's decision). The Hi.Events event is unpublished, and the Tickets page shows a "Tickets back soon" note with the widget and backup link commented out. Bring them back only when Ian says so; the steps are in a comment in `tickets.html`.
+- 2027 tickets are sold on Eventbrite (event 2004909535391, in St.Amant's account; tell Ginette there before changing the listing). The Tickets page shows Eventbrite's own checkout, started in `site.js`, so tickets, prices and sale dates are changed in Eventbrite, not here. It only shows tickets while the event is published and on sale. Keep the link to the Eventbrite page under it as a backup.
+- The tips under the checkout mention the second-hole offer and the Family 4-Pack. If either changes in Eventbrite, change the tips too.
+- Hi.Events (event 13019) is no longer used for sales. Three tickets were sold there in December 2026.
 - The email sign-up at the bottom of the home page (`#news`) saves to a private Google Sheet in Ian's Google account, through a Google Form (both named "Winter Fish-Off email sign-ups"). Keep its box unticked, and keep the sender's name, mailing address and unsubscribe line: Canada's anti-spam law asks for them. Never copy sign-ups into this repo.
 - The sponsor levels (Platinum, Gold, Silver, Bronze) come from Ian's 2027 sponsorship invitation. Keep the two the same.
 - The prize list and top fifty are from 2026. The top 5 prizes appear in both `index.html` and `prizes.html`: change both together, along with the "These are the 2026 prizes" notes. The rules come from the last posted ones, which say 2025 in places.
