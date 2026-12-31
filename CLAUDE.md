@@ -29,6 +29,7 @@ Plain HTML, CSS and JavaScript. No build step, nothing to install.
 - **Ticket sales are paused** (December 27, 2026, Ian's decision). The Hi.Events event is unpublished, and the Tickets page shows a "Tickets back soon" note with the widget and backup link commented out. Bring them back only when Ian says so; the steps are in a comment in `tickets.html`.
 - The email sign-up at the bottom of the home page (`#news`) saves to a private Google Sheet in Ian's Google account, through a Google Form (both named "Winter Fish-Off email sign-ups"). Keep its box unticked, and keep the sender's name, mailing address and unsubscribe line: Canada's anti-spam law asks for them. Never copy sign-ups into this repo.
 - The sponsor levels (Platinum, Gold, Silver, Bronze) come from Ian's 2027 sponsorship invitation. Keep the two the same.
+- Check-in for 2027 (Ian, December 31, 2026): no paper tickets. Anglers show their QR code on the ice and get a colored wristband and a hole claim tag, which they use to claim a hole and weigh in a fish.
 - The prize list and top fifty are from 2026. The top 5 prizes appear in both `index.html` and `prizes.html`: change both together, along with the "These are the 2026 prizes" notes. The rules come from the last posted ones, which say 2025 in places.
 
 ## Questions for Ian
@@ -39,7 +40,6 @@ Don't fill these in by guessing. Remove each one here once he answers.
 4. Which sponsors are back for 2027? Ian expects most of them; leave the logos for now.
 5. Is the hotel code FISH (10% off two nights) good for 2027?
 6. What was the 2024 St.Amant total? It is left off the St.Amant page until Ian confirms it. Is there an exact 2025 total? The page says $18,000+. ($140,000+ in all is confirmed.)
-7. Check-in is by QR code at the entrance in 2027 (no paper tickets). Will anglers get a wristband or a hole claim tag? Once Ian decides, update the rules that still describe paper tickets: "Claim it with the tag on your ticket", "All your tickets must be visible" and "Wear your ID tag to weigh a fish".
 
 ## Only when Ian says so
 - Moving winterfishoff.ca, or any other domain.
