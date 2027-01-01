@@ -54,20 +54,4 @@ $('#signup')?.addEventListener('submit', async e => {
   }
   button.disabled = false;
 });
-
-/* ---------- Ticket countdown ---------- */
-/* When tickets go on sale: January 7, 2027, 9 am in Manitoba (UTC-5 all year). If this changes, change the words on all eight pages too. */
-const onSale = Date.parse('2027-01-07T09:00:00-05:00');
-const tick = () => {
-  const left = Math.floor((onSale - Date.now()) / 1000), done = left <= 0;
-  const parts = [[Math.floor(left / 86400), 'day'], [Math.floor(left / 3600) % 24, 'hour'], [Math.floor(left / 60) % 60, 'minute'], [left % 60, 'second']];
-  $$('.onsale').forEach(box => {
-    const clock = box.querySelector('.clock');
-    clock.hidden = done;
-    if (done) { box.querySelector('.what').textContent = 'Tickets opening soon'; return; }
-    clock.innerHTML = parts.map(([n, unit]) => `<span><b>${n}</b> ${unit}${n === 1 ? '' : 's'}</span>`).join(' ');
-  });
-  if (!done) setTimeout(tick, 1000);
-};
-tick();
 }
